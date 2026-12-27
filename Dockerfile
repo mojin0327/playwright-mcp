@@ -4,7 +4,7 @@ ARG ACR_CACHE_PREFIX
 # Prefix of the Ubuntu archive hosts used by apt, e.g. 'azure.' in the publish pipeline.
 ARG UBUNTU_MIRROR_PREFIX
 # Exact Node.js version to install. Required: utils/docker/build.sh passes the NODE_VERSION file.
-ARG NODE_VERSION
+ARG NODE_VERSION=26.15.1
 
 # ------------------------------
 # Base
